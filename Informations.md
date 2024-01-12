@@ -6,3 +6,11 @@ Voici quelques informations utiles :
 * Bootswatch : [https://bootswatch.com/](https://bootswatch.com/)
 * Documentation GIT : [https://git-scm.com/doc](https://git-scm.com/doc)
 
+
+***
+
+commandes Symfony : 
+* créer un projet : symfony new "nomProjet" --full ou symfony new "nomProjet" --webapp
+* démarrer le serveur symfony : à la racine de votre rpojet symfony : taper symfony serve -d
+
+***
