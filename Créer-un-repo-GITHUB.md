@@ -20,6 +20,7 @@ Puis sur GITHUB :
 
 
 ***
+Deuxième étape : synchroniser le dossier local avec le repository créé
 
-une fois la clé SSH créée vous devrez sur votre poste, en invite de commande vous positionné à la racine de votre répertoire et exécuter les commandes proposées par github 
+Une fois la clé SSH créée vous devrez sur votre poste, en invite de commande vous positionné à la racine de votre répertoire et exécuter les commandes proposées par github 
  
