@@ -1,7 +1,8 @@
 Première étape : créer la clé SSH
 
-avoir ou créer, le cas échéant, un compte github. ([https://www.github.com](https://www.github.com))
-dans votre invite de commande taper la commande : ssh-keygen -t ed25519 -C "bonjour"
+Avoir ou créer, le cas échéant, un compte github. ([https://www.github.com](https://www.github.com))
+
+Dans votre invite de commande taper la commande : ssh-keygen -t ed25519 -C "bonjour"
 
 un fichier va être créer dans le répertoire : C:\Users\admin/.ssh/id_ed25519
 
