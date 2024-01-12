@@ -9,7 +9,7 @@ Voici quelques informations utiles :
 
 ***
 
-commandes Symfony : 
+Commandes Symfony : 
 * créer un projet : symfony new "nomProjet" --full ou symfony new "nomProjet" --webapp
 * démarrer le serveur symfony : à la racine de votre rpojet symfony : taper symfony serve -d
 
