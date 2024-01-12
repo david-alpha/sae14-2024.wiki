@@ -5,6 +5,7 @@ Voici quelques informations utiles :
 * bootstrap JS v5.3.2 : https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js
 * Bootswatch : [https://bootswatch.com/](https://bootswatch.com/)
 * Documentation GIT : [https://git-scm.com/doc](https://git-scm.com/doc)
+* Documentation Symfony : https://symfony.com/doc/current/index.html
 
 
 ***
